@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Tap Coins — MiniApp</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="app" class="app">
+    <header class="header">
+      <h1 id="title">Tap Coins</h1>
+      <div class="balance" id="balance">0</div>
+    </header>
+
+    <main class="main">
+      <div id="tapArea" class="tap-area">
+        <div id="tapButton" class="tap-button">Tap</div>
+        <div id="tapAnim" class="tap-anim"></div>
+      </div>
+
+      <div class="controls">
+        <button id="upgradeBtn" class="big-btn">Upgrade x2 (cost: <span id="upgradeCost">50</span>)</button>
+        <button id="dailyBtn" class="big-btn">Daily Bonus</button>
+        <button id="adBtn" class="big-btn">Watch Ad → Reward</button>
+        <button id="starsBtn" class="big-btn">Buy Stars Pack (Telegram)</button>
+        <button id="subBtn" class="big-btn">Subscribe Premium</button>
+      </div>
+
+      <div class="meta">
+        <div>Level: <span id="level">1</span></div>
+        <div>Clicks: <span id="clicks">0</span></div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <small>Dark theme supported by Telegram</small>
+    </footer>
+  </div>
+
+  <script src="telegram.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

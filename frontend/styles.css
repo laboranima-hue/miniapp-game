@@ -1,0 +1,23 @@
+:root{
+  --bg: #f7f9fc;
+  --card: #ffffff;
+  --accent: #ffb33e;
+  --text: #12202b;
+}
+html,body{height:100%;margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial}
+.app{min-height:100%;display:flex;flex-direction:column;background:var(--bg);color:var(--text);padding:16px}
+.header{display:flex;justify-content:space-between;align-items:center}
+.balance{font-weight:700;font-size:18px}
+.main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.tap-area{width:100%;display:flex;justify-content:center;margin:16px 0}
+.tap-button{width:180px;height:180px;border-radius:50%;background:linear-gradient(180deg,var(--accent),#ff8a00);display:flex;align-items:center;justify-content:center;font-size:28px;color:#fff;box-shadow:0 6px 18px rgba(0,0,0,0.15);touch-action:manipulation}
+.tap-button:active{transform:scale(0.98)}
+.controls{width:100%;display:flex;flex-direction:column;gap:10px;max-width:420px;margin-top:12px}
+.big-btn{padding:12px;border-radius:12px;border:none;background:#fff;box-shadow:0 3px 10px rgba(0,0,0,0.06);font-size:16px}
+.meta{margin-top:8px;display:flex;gap:16px}
+.footer{text-align:center;padding:12px 0;color:#6b7a86}
+@media (prefers-color-scheme:dark){
+  :root{--bg:#0b1220;--card:#0f1720;--accent:#ffd36b;--text:#e6f0fa}
+  body{background:var(--bg);color:var(--text)}
+  .big-btn{background:var(--card)}
+}
